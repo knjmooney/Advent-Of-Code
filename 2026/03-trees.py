@@ -23,7 +23,6 @@ def rr(a):
 
 trees = {(i, j) for i, d in enumerate(data.splitlines()) for j, e in enumerate(d) if e == '#'}
 
-print(trees)
 count = 0
 for e in combinations(trees, 2):
     a, b = sorted(e)
